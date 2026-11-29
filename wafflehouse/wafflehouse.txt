@@ -5,7 +5,7 @@ Refresh: 1
 Color: 0 0 0
 Font: 1, 10, 1, "Arial"
 IconFile: 1, 64, 64, 32, 32, "https://raw.githubusercontent.com/mookiemoo1103/flighttracker/main/wafflehouse/assets/waffle-house-icon.png"
-; Locations: 2119
+; Locations: 2123
 Object: 25.100760,-80.434590
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1310\n100270 OVERSEAS HWY\nKEY LARGO, FL, 33037\nhttps://locations.wafflehouse.com/keylargo-fl-1310/"
@@ -1274,6 +1274,10 @@ Object: 30.439860,-86.582160
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #282\n1105 EGLIN PKWY\nSHALIMAR, FL, 32579\nhttps://locations.wafflehouse.com/shalimar-fl-282/"
 End:
+Object: 30.440430,-93.970010
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2610\n34947 US HWY 96 S\nBUNA, TX, 77612\nhttps://locations.wafflehouse.com/buna-tx-2610/"
+End:
 Object: 30.445390,-87.232870
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2003\n3300 WEST PARK PLACE\nPENSACOLA, FL, 32505\nhttps://locations.wafflehouse.com/pensacola-fl-2003/"
@@ -1770,9 +1774,9 @@ Object: 31.193560,-81.485400
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2055\n4510 ALTAMA AVENUE\nBRUNSWICK, GA, 31520\nhttps://locations.wafflehouse.com/brunswick-ga-2055/"
 End:
-Object: 31.206100,-82.341140
+Object: 31.208680,-82.378010
 Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #2608\n1600 SOUTH GEORGIA\nWAYCROSS, GA, 31501\nhttps://locations.wafflehouse.com/waycross-ga-2608/"
+Icon: 0,0,0,1,1,"Waffle House #2608\n1600 SOUTH GEORGIA PARKWAY WEST\nWAYCROSS, GA, 31501\nhttps://locations.wafflehouse.com/waycross-ga-2608/"
 End:
 Object: 31.215790,-85.431340
 Threshold: 999
@@ -2121,6 +2125,10 @@ End:
 Object: 32.330110,-90.126080
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2139\n96 RIVERVIEW DRIVE\nFLOWOOD, MS, 39232\nhttps://locations.wafflehouse.com/flowood-ms-2139/"
+End:
+Object: 32.333370,-89.141580
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2605\n298 EASTSIDE DR\nNEWTON, MS, 39345\nhttps://locations.wafflehouse.com/newton-ms-2605/"
 End:
 Object: 32.334140,-96.617990
 Threshold: 999
@@ -2958,9 +2966,17 @@ Object: 33.056520,-96.688310
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1579\n1740 E SPRING CREEK\nPLANO, TX, 75074\nhttps://locations.wafflehouse.com/plano-tx-1579/"
 End:
+Object: 33.095570,-96.796730
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2604\n8612 OHIO DR\nPLANO, TX, 75024\nhttps://locations.wafflehouse.com/plano-tx-2604/"
+End:
 Object: 33.095570,-80.031530
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2345\n2697 US HWY 52\nMONCKS CORNER, SC, 29461\nhttps://locations.wafflehouse.com/monckscorner-sc-2345/"
+End:
+Object: 33.097930,-84.342420
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2600\n123 GRIFFIN ST\nZEBULON, GA, 30295\nhttps://locations.wafflehouse.com/zebulon-ga-2600/"
 End:
 Object: 33.099570,-83.246010
 Threshold: 999
@@ -4682,13 +4698,13 @@ Object: 34.155250,-84.173290
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #874\n310 BRANNON RD\nCUMMING, GA, 30041\nhttps://locations.wafflehouse.com/cumming-ga-874/"
 End:
+Object: 34.157090,-79.866560
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #751\n3760 W. PALMETTO ST.\nFLORENCE, SC, 29501\nhttps://locations.wafflehouse.com/florence-sc-751/"
+End:
 Object: 34.157150,-86.835180
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2453\n225 COMPASS WAY SW\nCULLMAN, AL, 35055\nhttps://locations.wafflehouse.com/cullman-al-2453/"
-End:
-Object: 34.157250,-79.866460
-Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #751\n3550 W. PALMETTO ST.\nFLORENCE, SC, 29501\nhttps://locations.wafflehouse.com/florence-sc-751/"
 End:
 Object: 34.157780,-84.877640
 Threshold: 999
@@ -5209,10 +5225,6 @@ End:
 Object: 34.712650,-87.667180
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1013\n183 HIGHWAY 43 SOUTH\nTUSCUMBIA, AL, 35674\nhttps://locations.wafflehouse.com/tuscumbia-al-1013/"
-End:
-Object: 34.714530,-92.224240
-Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #612\n3202 BANKHEAD DRIVE\nLITTLE ROCK, AR, 72206\nhttps://locations.wafflehouse.com/littlerock-ar-612/"
 End:
 Object: 34.715800,-92.343320
 Threshold: 999
@@ -8461,6 +8473,10 @@ End:
 Object: 41.609930,-83.709920
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1498\n7050 ORCHARD CENTRE\nHOLLAND, OH, 43528\nhttps://locations.wafflehouse.com/holland-oh-1498/"
+End:
+Object: 41.634300,-83.486770
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2615\n918 S. WHEELING ST\nOREGON, OH, 43616\nhttps://locations.wafflehouse.com/oregon-oh-2615/"
 End:
 Object: 41.642930,-81.429700
 Threshold: 999
