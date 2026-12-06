@@ -990,10 +990,6 @@ Object: 30.311200,-89.767490
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #947\n140 BROWNSWITCH RD\nSLIDELL, LA, 70458\nhttps://locations.wafflehouse.com/slidell-la-947/"
 End:
-Object: 30.313050,-95.466930
-Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #2583\n906 WEST DAVIS ST\nConroe, TX, 77301\nhttps://locations.wafflehouse.com/conroe-tx-2583/"
-End:
 Object: 30.313120,-89.356650
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1003\n1002 U.S. HWY 90\nBAY SAINT LOUIS, MS, 39520\nhttps://locations.wafflehouse.com/baysaintlouis-ms-1003/"
@@ -1001,6 +997,10 @@ End:
 Object: 30.313580,-91.832980
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #826\n2998 GRAND POINT HWY\nHENDERSON, LA, 70517\nhttps://locations.wafflehouse.com/henderson-la-826/"
+End:
+Object: 30.313590,-95.467780
+Threshold: 999
+Icon: 0,0,0,1,1,"Waffle House #2583\n906 WEST DAVIS ST\nConroe, TX, 77301\nhttps://locations.wafflehouse.com/conroe-tx-2583/"
 End:
 Object: 30.323230,-92.031700
 Threshold: 999
@@ -3958,7 +3958,7 @@ Object: 33.804200,-79.010130
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2028\n1690 E HWY 501\nCONWAY, SC, 29526\nhttps://locations.wafflehouse.com/conway-sc-2028/"
 End:
-Object: 33.804350,-85.176060
+Object: 33.804370,-85.176160
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #2475\n32 FIVE POINTS ROAD\nBUCHANAN, GA, 30113\nhttps://locations.wafflehouse.com/buchanan-ga-2475/"
 End:
