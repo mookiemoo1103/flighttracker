@@ -7514,9 +7514,9 @@ Object: 37.942300,-91.791640
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1681\n1405 MARTIN SPRINGS\nROLLA, MO, 65401\nhttps://locations.wafflehouse.com/rolla-mo-1681/"
 End:
-Object: 37.978080,-78.210350
+Object: 37.978480,-78.211430
 Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #2588\n59 MARKET STREET\nZion Crossroads, VA, 22942\nhttps://locations.wafflehouse.com/zioncrossroads-va-2588/"
+Icon: 0,0,0,1,1,"Waffle House #2588\n59 MARKET STREET\nZION CROSSROADS, VA, 22942\nhttps://locations.wafflehouse.com/zioncrossroads-va-2588/"
 End:
 Object: 37.983050,-84.496350
 Threshold: 999
