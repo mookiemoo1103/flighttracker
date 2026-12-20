@@ -5,7 +5,7 @@ Refresh: 1
 Color: 0 0 0
 Font: 1, 10, 1, "Arial"
 IconFile: 1, 64, 64, 32, 32, "https://raw.githubusercontent.com/mookiemoo1103/flighttracker/main/wafflehouse/assets/waffle-house-icon.png"
-; Locations: 2123
+; Locations: 2122
 Object: 25.100760,-80.434590
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1310\n100270 OVERSEAS HWY\nKEY LARGO, FL, 33037\nhttps://locations.wafflehouse.com/keylargo-fl-1310/"
@@ -8457,10 +8457,6 @@ End:
 Object: 41.487690,-75.695220
 Threshold: 999
 Icon: 0,0,0,1,1,"Waffle House #1635\n933 SOUTH STATE ST\nCLARKS SUMMIT, PA, 18411\nhttps://locations.wafflehouse.com/clarkssummit-pa-1635/"
-End:
-Object: 41.530000,-83.635780
-Threshold: 999
-Icon: 0,0,0,1,1,"Waffle House #1467\n26046 N DIXIE HWY\nPERRYSBURG, OH, 43551\nhttps://locations.wafflehouse.com/perrysburg-oh-1467/"
 End:
 Object: 41.550700,-83.605710
 Threshold: 999
